@@ -1,0 +1,10 @@
+[
+  {"id": 3, "nombre": "Lote A", "tipo_fruta": "Mango", "edad": 5, "produccion_anual": 120},
+  {"id": 1, "nombre": "Lote B", "tipo_fruta": "Naranja", "edad": 3, "produccion_anual": 80},
+  {"id": 5, "nombre": "Lote C", "tipo_fruta": "Manzana", "edad": 7, "produccion_anual": 200},
+  {"id": 2, "nombre": "Lote D", "tipo_fruta": "Papaya", "edad": 4, "produccion_anual": 95},
+  {"id": 8, "nombre": "Lote E", "tipo_fruta": "Limón", "edad": 6, "produccion_anual": 150},
+  {"id": 6, "nombre": "Lote F", "tipo_fruta": "Guayaba", "edad": 2, "produccion_anual": 60},
+  {"id": 4, "nombre": "Lote G", "tipo_fruta": "Aguacate", "edad": 5, "produccion_anual": 180},
+  {"id": 7, "nombre": "Lote H", "tipo_fruta": "Mandarina", "edad": 3, "produccion_anual": 110}
+]
